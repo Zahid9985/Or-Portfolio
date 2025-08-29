@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="#home"></a>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#skills" class="nav-link">Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#gallery" class="nav-link">Gallery</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Hi, I'm <span class="highlight">Zahid Mondal</span></h1>
+                <p class="hero-subtitle">Web Developer & AI/ML Learner</p>
+                <p class="hero-description">
+                    CSE student at Adamas University. I build clean, user-friendly websites and I’m exploring AI/ML to combine creativity with problem solving.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="photo/IMG-20241206-WA0033.jpg" alt="Zahid Mondal" class="profile-image">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                       I’m a B.Tech Computer Science and Engineering student at Adamas University, passionate about fullstack development and exploring AI/ML. 
+                       
+                    </p>
+                    <p>
+                        I’ve built projects ranging from personal portfolio websites to tools like QR code generators and tour planning platforms. I enjoy problem solving, taking on coding challenges, and continuously learning new technologies. My long-term goal is to work on impactful projects, ideally in AI/ML or web applications, both in India and abroad.
+                    </p>
+                    <div class="about-stats">
+                         <div class="stat">
+                            <h3>10+</h3>
+                            <p>Projects Completed</p>
+                        </div>
+
+                        <div class="stat">
+                            <h3>3+</h3>
+                            <p>Internship</p>
+                        </div>
+                       
+                        <div class="stat">
+                            <h3>8+</h3>
+                            <p>Tools & Frameworks</p>
+                        </div>
+
+                        <div class="stat">
+                            <h3>1+</h3>
+                            <p>Hackathon Participant</p>
+                        </div>
+
+                         <div class="stat">
+                            <h3>13+</h3>
+                            <p>Certification</p>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">My Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Programming Languages</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">Python</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">C</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 60%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Java</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 45%"></div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>AI/ML</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">Python</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Linear Regression</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 30%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">NumPy</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 60%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Pandas</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 60%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Web Development</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">HTML</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">CSS</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">JavaScript</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 60%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Responsive design</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 50%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Backend</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">Node.js</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 70%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Python</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 65%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Git & GitHub</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 60%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3>Soft Skills</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">Problem Solving</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 70%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Team Collaboration</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Communication</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 60%"></div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">My Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="projects\qr.jpeg" alt="QR Code Generator" class="project-img">
+                        <div class="project-placeholder">
+                            <i class="fas fa-qrcode"></i>
+                            <p>Add Project Screenshot</p>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>QR Code Generator</h3>
+                        <p>A clean and intuitive web application for generating QR codes from text input. Features include real-time QR code generation and download functionality.</p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://zahid9985.github.io/Qr_Code_Generator/" class="btn btn-small">Live Demo</a>
+                            <a href="https://github.com/Zahid9985/Qr_Code_Generator.git" class="btn btn-small btn-outline">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="projects\product_preview.png" alt="product preview card" class="project-img">
+                        <div class="project-placeholder">
+                            <i class="fas fa-mobile-alt"></i>
+                            <p>Add Project Screenshot</p>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Product Preview card</h3>
+                        <p>A lightweight component for displaying product info in a sleek way.</p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                           
+                        </div>
+                        <div class="project-links">
+                            <a href="https://zahid9985.github.io/product-preview-card-component-main-D-/" class="btn btn-small">Live Demo</a>
+                            <a href="https://github.com/Zahid9985/product-preview-card-component-main-D-.git" class="btn btn-small btn-outline">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="projects\e-comerse-website.png" alt="Dashboard App" class="project-img">
+                        <div class="project-placeholder">
+                            <i class="fas fa-chart-line"></i>
+                            <p>Add Project Screenshot</p>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>E-commerce Website Landing Page</h3>
+                        <p>Responsive e-commerce landing page built to highlight products with a clean, modern UI.</p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn btn-small">Live Demo</a>
+                            <a href="#" class="btn btn-small btn-outline">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="projects\chat app.png" alt="Dashboard App" class="project-img">
+                        <div class="project-placeholder">
+                            
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>chat-app-illustration</h3>
+                        <p>An illustration of a chat application interface created using HTML and CSS. Designed to showcase clean UI elements, message layouts, and responsive styling. with a clean, modern UI.</p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            
+                        </div>
+                        <div class="project-links">
+                            <a href="https://zahid9985.github.io/chat-app-illustration/" class="btn btn-small">Live Demo</a>
+                            <a href="https://github.com/Zahid9985/chat-app-illustration.git" class="btn btn-small btn-outline">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Photo Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2 class="section-title">Photo Gallery</h2>
+            <div class="gallery-container">
+                <div class="gallery-slider">
+                    <div class="gallery-slide active">
+                        <div class="gallery-image">
+                            <img src="galary\hackathon group 4th pos.jpeg" alt="Beautiful Sunset" class="gallery-img">
+                            <div class="image-placeholder">
+                                
+                                <p>Add Your Photo 1</p>
+                            </div>
+                        </div>
+                        <div class="gallery-caption">
+                            <h3>Team- Connect Crew 💥
+                                </h3>
+                            <p>Our team participated in Smart India Hackathon 2024 and achieved 4th place.</p>
+                        </div>
+                    </div>
+                    <div class="gallery-slide">
+                        <div class="gallery-image">
+                            <img src="galary\hackathon with frn.jpeg" alt="City Architecture" class="gallery-img">
+                            <div class="image-placeholder">
+                                <i class="fas fa-image"></i>
+                                <p>Add Your Photo 2</p>
+                            </div>
+                        </div>
+                        <div class="gallery-caption">
+                            <h3>Smart India Hackathon 2024</h3>
+                            <p>Teamwork moment captured at Smart India Hackathon</p>
+                        </div>
+                    </div>
+                    <div class="gallery-slide">
+                        <div class="gallery-image">
+                            <img src="galary\hackathon grp.jpeg" alt="Nature Photography" class="gallery-img">
+                            <div class="image-placeholder">
+                                <i class="fas fa-image"></i>
+                                <p>Connect Crew</p>
+                            </div>
+                        </div>
+                        <div class="gallery-caption">
+                            <h3>Connect Crew</h3>
+                            
+                        </div>
+                    </div>
+                    <div class="gallery-slide">
+                        <div class="gallery-image">
+                            <img src="photo\20241113_124722.jpg" alt="Portrait Session" class="gallery-img">
+                            <div class="image-placeholder">
+                                <i class="fas fa-image"></i>
+                                <p>Add Your Photo 4</p>
+                            </div>
+                        </div>
+                        <div class="gallery-caption">
+                            <h3>Adamas University Library</h3>
+                            <p>Library vibes — learning, coding, and exploring.</p>
+                        </div>
+                    </div>
+                    <div class="gallery-slide">
+                        <div class="gallery-image">
+                            <img src="galary\WhatsApp Image 2025-08-30 at 01.10.58_2c2d21d1.jpg" alt="Street Photography" class="gallery-img">
+                            <div class="image-placeholder">
+                                <i class="fas fa-image"></i>
+                                <p>Add Your Photo 5</p>
+                            </div>
+                        </div>
+                        <div class="gallery-caption">
+                            <h3>A small pause, a quick click.</h3>
+                            
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Gallery Navigation -->
+                <div class="gallery-nav">
+                    <button class="gallery-btn prev-btn" aria-label="Previous">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="gallery-btn next-btn" aria-label="Next">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+                
+                <!-- Gallery Dots -->
+                <div class="gallery-dots">
+                    <button class="dot active" data-slide="0"></button>
+                    <button class="dot" data-slide="1"></button>
+                    <button class="dot" data-slide="2"></button>
+                    <button class="dot" data-slide="3"></button>
+                    <button class="dot" data-slide="4"></button>
+                </div>
+                
+                <!-- Auto-play Controls -->
+                <div class="gallery-controls">
+                    <button class="control-btn play-btn active" aria-label="Pause Auto-play">
+                        <i class="fas fa-pause"></i>
+                    </button>
+                    <button class="control-btn stop-btn" aria-label="Stop Auto-play">
+                        <i class="fas fa-stop"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Let's work together!</h3>
+                    <p>I'm always interested in new opportunities and exciting projects. Feel free to reach out!</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>mondalz493@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+91 8509074960</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Kolkata, India</span>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://github.com/Zahid9985" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/zahid-mondal-83a2592a7?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="https://x.com/mondalz493?t=BW8YhAZjAt6qtHeVe0leBg&s=09" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.instagram.com/zahid_e404?igsh=MWh0a244ZTg5dDc5aQ==" class="social-link"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" name="subject" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Zahid Mondal. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html> 
